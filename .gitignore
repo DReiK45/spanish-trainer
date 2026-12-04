@@ -1,0 +1,14 @@
+# ОС и редакторы
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.vscode/
+.idea/
+
+# Локальные временные файлы
+*.log
+tmp/
+
+# Системное
+node_modules/
